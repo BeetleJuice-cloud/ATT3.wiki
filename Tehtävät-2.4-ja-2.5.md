@@ -15,3 +15,7 @@ Integraatio on toteutettu suoraan Herokun ja GitHubin välille:
 * Nyt joka kerta kun main-haaraan tehdään push, Heroku tekee automaattisen deployn.
 
 Tämä vastaa jatkuvaa toimitusta (Continuous Delivery) – sovellus on aina ajan tasalla ilman manuaalista työtä.
+
+Ongelmia suorituksessa:
+* Herokun kanssa oli aluksi ongelmia sen yhdistämiseen.(väärä sähköposti)
+* Tehtävissä ei oikeastaan tullut ongelmia sen jälkeen. Ainoa asia, joka piti ottaa huomioon oli vaihtaa komennoissa master->main.
