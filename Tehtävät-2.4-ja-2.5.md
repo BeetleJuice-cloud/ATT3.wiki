@@ -11,5 +11,5 @@ Deployment testattiin onnistuneesti ja sovellus saatiin ajettua pilviympäristö
 Integraatio on toteutettu suoraan Herokun ja GitHubin välille:
 * Herokun Deploy-välilehdellä yhdistettiin GitHub-repo BeetleJuice-cloud/ATT3
 * Otettiin käyttöön "Enable Automatic Deploys"
-* Nyt joka kerta kun main-haaraan tehdään push, Heroku tekee automaattisen deployn
+* Nyt joka kerta kun main-haaraan tehdään push, Heroku tekee automaattisen deployn.
 Tämä vastaa jatkuvaa toimitusta (Continuous Delivery) – sovellus on aina ajan tasalla ilman manuaalista työtä.
